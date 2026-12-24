@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<rect width="420" height="150" fill="none"/>
+<g fill="none" stroke="#E9DFC9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 54 L210 13 L260 54"/>
+<path d="M178 54 L210 28 L242 54"/>
+<path d="M195 54 L210 42 L225 54"/>
+</g>
+<text x="210" y="91" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="5" fill="#F4EBDD">AFFICIONADO</text>
+<text x="210" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="4" fill="#C9BDA9">COFFEE ROASTERS</text>
+</svg>
